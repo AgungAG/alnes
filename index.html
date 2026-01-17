@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV Alnes Sukses Makmur - Supplier Kemiri Berkualitas Tinggi. Jual kemiri grosir dan eceran dengan harga terbaik.">
+    <meta name="keywords" content="kemiri, jual kemiri, supplier kemiri, kemiri grosir, kemiri berkualitas, CV Alnes Sukses Makmur, candlenut, kemiri Indonesia">
+    <meta name="author" content="CV Alnes Sukses Makmur">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="CV Alnes Sukses Makmur - Supplier Kemiri Berkualitas">
+    <meta property="og:description" content="Supplier kemiri berkualitas tinggi dengan harga terjangkau. Melayani grosir dan eceran ke seluruh Indonesia.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=1200">
+    <title>CV Alnes Sukses Makmur - Supplier Kemiri Berkualitas Tinggi Indonesia</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+        * { font-family: 'Poppins', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #065f46 0%, #047857 50%, #059669 100%); }
+        .card-shadow { box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        .hero-overlay { background: linear-gradient(135deg, rgba(6, 95, 70, 0.9) 0%, rgba(4, 120, 87, 0.85) 50%, rgba(5, 150, 105, 0.8) 100%); }
+        html { scroll-behavior: smooth; }
+        .product-card:hover .product-img { transform: scale(1.05); }
+        .product-img { transition: transform 0.3s ease; }
+        .login-bg { background: linear-gradient(135deg, rgba(6, 95, 70, 0.95) 0%, rgba(4, 120, 87, 0.9) 100%); }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .stat-card { backdrop-filter: blur(10px); background: rgba(255,255,255,0.1); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-emerald-600">
+                        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=100&h=100&fit=crop" alt="Logo Kemiri" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <span class="text-xl font-bold text-emerald-800 block leading-tight">CV Alnes Sukses Makmur</span>
+                        <span class="text-xs text-emerald-600">Supplier Kemiri Terpercaya</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#beranda" class="nav-link text-gray-700 hover:text-emerald-600 font-medium py-2" onclick="showPage('home')">Beranda</a>
+                    <a href="#produk" class="nav-link text-gray-700 hover:text-emerald-600 font-medium py-2" onclick="showPage('home')">Produk</a>
+                    <a href="#tentang" class="nav-link text-gray-700 hover:text-emerald-600 font-medium py-2" onclick="showPage('home')">Tentang Kami</a>
+                    <a href="#kontak" class="nav-link text-gray-700 hover:text-emerald-600 font-medium py-2" onclick="showPage('home')">Kontak</a>
+                    <button onclick="checkLoginAndShowDashboard()" class="bg-emerald-600 text-white px-5 py-2 rounded-lg hover:bg-emerald-700 transition flex items-center">
+                        <i class="fas fa-lock mr-2"></i>Dashboard
+                    </button>
+                </div>
+                <button class="md:hidden text-gray-700" onclick="toggleMobile()">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden pb-4">
+                <a href="#beranda" class="block py-2 text-gray-700" onclick="showPage('home')">Beranda</a>
+                <a href="#produk" class="block py-2 text-gray-700" onclick="showPage('home')">Produk</a>
+                <a href="#tentang" class="block py-2 text-gray-700" onclick="showPage('home')">Tentang Kami</a>
+                <a href="#kontak" class="block py-2 text-gray-700" onclick="showPage('home')">Kontak</a>
+                <button onclick="checkLoginAndShowDashboard()" class="w-full mt-2 bg-emerald-600 text-white px-4 py-2 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-lock mr-2"></i>Dashboard
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <div id="homePage">
+        <!-- Hero Section -->
+        <section id="beranda" class="relative min-h-[600px] flex items-center">
+            <div class="absolute inset-0">
+                <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=1920&h=1080&fit=crop" alt="Kemiri Berkualitas" class="w-full h-full object-cover">
+                <div class="hero-overlay absolute inset-0"></div>
+            </div>
+            <div class="relative max-w-7xl mx-auto px-4 py-20">
+                <div class="grid md:grid-cols-2 gap-10 items-center">
+                    <div class="text-white">
+                        <span class="bg-white/20 px-4 py-2 rounded-full text-sm font-medium mb-4 inline-block">
+                            <i class="fas fa-star text-yellow-400 mr-2"></i>Supplier Kemiri #1 Indonesia
+                        </span>
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">Kemiri Berkualitas Premium untuk Kebutuhan Anda</h1>
+                        <p class="text-lg mb-8 text-emerald-100 leading-relaxed">CV Alnes Sukses Makmur menyediakan kemiri pilihan langsung dari petani lokal. Melayani pembelian grosir dan eceran dengan harga kompetitif ke seluruh Indonesia.</p>
+                        <div class="flex flex-wrap gap-4">
+                            <a href="#produk" class="bg-white text-emerald-700 px-8 py-4 rounded-xl font-semibold hover:bg-emerald-50 transition shadow-lg">
+                                <i class="fas fa-shopping-cart mr-2"></i>Lihat Produk
+                            </a>
+                            <a href="https://wa.me/6281281929544" class="border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-emerald-700 transition">
+                                <i class="fab fa-whatsapp mr-2"></i>Hubungi Kami
+                            </a>
+                        </div>
+                        <!-- Stats -->
+                        <div class="grid grid-cols-3 gap-4 mt-10">
+                            <div class="stat-card p-4 rounded-xl text-center">
+                                <p class="text-3xl font-bold">500+</p>
+                                <p class="text-sm text-emerald-200">Pelanggan</p>
+                            </div>
+                            <div class="stat-card p-4 rounded-xl text-center">
+                                <p class="text-3xl font-bold">50+</p>
+                                <p class="text-sm text-emerald-200">Ton/Bulan</p>
+                            </div>
+                            <div class="stat-card p-4 rounded-xl text-center">
+                                <p class="text-3xl font-bold">34</p>
+                                <p class="text-sm text-emerald-200">Provinsi</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hidden md:block">
+                        <div class="relative animate-float">
+                            <img src="https://images.unsplash.com/photo-1599420186946-7b6fb4e297f0?w=500&h=500&fit=crop" alt="Kemiri Premium" class="rounded-3xl shadow-2xl border-4 border-white/30">
+                            <div class="absolute -bottom-5 -left-5 bg-white p-4 rounded-xl shadow-lg">
+                                <div class="flex items-center gap-3">
+                                    <div class="bg-emerald-100 p-3 rounded-full">
+                                        <i class="fas fa-check-circle text-emerald-600 text-xl"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-gray-800">100% Alami</p>
+                                        <p class="text-sm text-gray-500">Tanpa Pengawet</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Keunggulan -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center mb-14">
+                    <span class="bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-semibold">KEUNGGULAN KAMI</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-4">Mengapa Memilih CV Alnes Sukses Makmur?</h2>
+                    <p class="text-gray-600 mt-3 max-w-2xl mx-auto">Kami berkomitmen memberikan produk dan layanan terbaik untuk kepuasan pelanggan</p>
+                </div>
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div class="text-center p-8 card-shadow rounded-2xl bg-gradient-to-br from-emerald-50 to-white hover:shadow-xl transition group">
+                        <div class="bg-emerald-600 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition">
+                            <i class="fas fa-award text-white text-3xl"></i>
+                        </div>
+                        <h3 class="font-bold text-xl mb-3">Kualitas Premium</h3>
+                        <p class="text-gray-600">Kemiri pilihan grade A dengan standar kualitas internasional</p>
+                    </div>
+                    <div class="text-center p-8 card-shadow rounded-2xl bg-gradient-to-br from-emerald-50 to-white hover:shadow-xl transition group">
+                        <div class="bg-emerald-600 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition">
+                            <i class="fas fa-tags text-white text-3xl"></i>
+                        </div>
+                        <h3 class="font-bold text-xl mb-3">Harga Bersaing</h3>
+                        <p class="text-gray-600">Harga terjangkau langsung dari sumber untuk grosir & eceran</p>
+                    </div>
+                    <div class="text-center p-8 card-shadow rounded-2xl bg-gradient-to-br from-emerald-50 to-white hover:shadow-xl transition group">
+                        <div class="bg-emerald-600 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition">
+                            <i class="fas fa-truck text-white text-3xl"></i>
+                        </div>
+                        <h3 class="font-bold text-xl mb-3">Pengiriman Cepat</h3>
+                        <p class="text-gray-600">Layanan pengiriman express ke seluruh Indonesia</p>
+                    </div>
+                    <div class="text-center p-8 card-shadow rounded-2xl bg-gradient-to-br from-emerald-50 to-white hover:shadow-xl transition group">
+                        <div class="bg-emerald-600 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition">
+                            <i class="fas fa-headset text-white text-3xl"></i>
+                        </div>
+                        <h3 class="font-bold text-xl mb-3">Layanan 24/7</h3>
+                        <p class="text-gray-600">Tim customer service siap membantu kapan saja</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Produk -->
+        <section id="produk" class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center mb-14">
+                    <span class="bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-semibold">PRODUK KAMI</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-4">Pilihan Kemiri Berkualitas</h2>
+                    <p class="text-gray-600 mt-3 max-w-2xl mx-auto">Berbagai varian kemiri terbaik untuk memenuhi kebutuhan rumah tangga dan industri</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Product 1 -->
+                    <div class="product-card bg-white rounded-2xl card-shadow overflow-hidden hover:shadow-2xl transition group">
+                        <div class="relative h-64 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=600&h=400&fit=crop" alt="Kemiri Utuh Grade A" class="product-img w-full h-full object-cover">
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-emerald-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Best Seller</span>
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-yellow-500 text-white px-3 py-1 rounded-full text-sm font-semibold">Grade A</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl mb-2 text-gray-800">Kemiri Utuh Grade A</h3>
+                            <p class="text-gray-600 text-sm mb-4">Kemiri utuh berkualitas premium, dipilih dari biji terbaik. Cocok untuk bumbu masakan dan industri kosmetik.</p>
+                            <div class="flex items-center gap-2 mb-4">
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <span class="text-gray-500 text-sm">(128 ulasan)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-gray-400 text-sm line-through">Rp 30.000</span>
+                                    <span class="text-emerald-600 font-bold text-2xl block">Rp 25.000<span class="text-sm font-normal">/kg</span></span>
+                                </div>
+                                <a href="https://wa.me/6281281929544?text=Saya%20ingin%20memesan%20Kemiri%20Utuh%20Grade%20A" class="bg-emerald-600 text-white px-5 py-3 rounded-xl text-sm font-semibold hover:bg-emerald-700 transition">
+                                    <i class="fab fa-whatsapp mr-2"></i>Pesan
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card bg-white rounded-2xl card-shadow overflow-hidden hover:shadow-2xl transition group">
+                        <div class="relative h-64 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1599420186946-7b6fb4e297f0?w=600&h=400&fit=crop" alt="Kemiri Pecah" class="product-img w-full h-full object-cover">
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Praktis</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl mb-2 text-gray-800">Kemiri Pecah Siap Pakai</h3>
+                            <p class="text-gray-600 text-sm mb-4">Kemiri yang sudah dipecah dan dibersihkan, siap pakai untuk kebutuhan memasak sehari-hari.</p>
+                            <div class="flex items-center gap-2 mb-4">
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star-half-alt text-yellow-400"></i>
+                                <span class="text-gray-500 text-sm">(89 ulasan)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-gray-400 text-sm line-through">Rp 27.000</span>
+                                    <span class="text-emerald-600 font-bold text-2xl block">Rp 22.000<span class="text-sm font-normal">/kg</span></span>
+                                </div>
+                                <a href="https://wa.me/6281281929544?text=Saya%20ingin%20memesan%20Kemiri%20Pecah" class="bg-emerald-600 text-white px-5 py-3 rounded-xl text-sm font-semibold hover:bg-emerald-700 transition">
+                                    <i class="fab fa-whatsapp mr-2"></i>Pesan
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card bg-white rounded-2xl card-shadow overflow-hidden hover:shadow-2xl transition group">
+                        <div class="relative h-64 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=600&h=400&fit=crop" alt="Kemiri Grosir" class="product-img w-full h-full object-cover">
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-purple-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Grosir</span>
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-red-500 text-white px-3 py-1 rounded-full text-sm font-semibold">Hemat 20%</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl mb-2 text-gray-800">Paket Grosir 50 Kg</h3>
+                            <p class="text-gray-600 text-sm mb-4">Paket hemat untuk kebutuhan industri, restoran, dan reseller. Harga spesial dengan kualitas terjamin.</p>
+                            <div class="flex items-center gap-2 mb-4">
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <i class="fas fa-star text-yellow-400"></i>
+                                <span class="text-gray-500 text-sm">(56 ulasan)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-gray-400 text-sm line-through">Rp 25.000</span>
+                                    <span class="text-emerald-600 font-bold text-2xl block">Rp 20.000<span class="text-sm font-normal">/kg</span></span>
+                                </div>
+                                <a href="https://wa.me/6281281929544?text=Saya%20ingin%20memesan%20Kemiri%20Grosir%2050kg" class="bg-emerald-600 text-white px-5 py-3 rounded-xl text-sm font-semibold hover:bg-emerald-700 transition">
+                                    <i class="fab fa-whatsapp mr-2"></i>Pesan
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tentang Kami -->
+        <section id="tentang" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&h=600&fit=crop" alt="Gudang Kemiri CV Alnes" class="rounded-2xl shadow-2xl">
+                        <div class="absolute -bottom-8 -right-8 bg-emerald-600 text-white p-6 rounded-2xl shadow-xl hidden md:block">
+                            <p class="text-4xl font-bold">4+</p>
+                            <p class="text-emerald-200">Tahun Pengalaman</p>
+                        </div>
+                        <div class="absolute -top-8 -left-8 bg-white p-4 rounded-2xl shadow-xl hidden md:block">
+                            <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=150&h=150&fit=crop" alt="Kemiri" class="w-24 h-24 rounded-xl object-cover">
+                        </div>
+                    </div>
+                    <div>
+                        <span class="bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-semibold">TENTANG KAMI</span>
+                        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-4 mb-6">CV Alnes Sukses Makmur</h2>
+                        <p class="text-gray-600 mb-4 leading-relaxed">CV Alnes Sukses Makmur adalah perusahaan yang bergerak di bidang perdagangan kemiri berkualitas tinggi. Berdiri sejak tahun 2020, kami telah melayani ribuan pelanggan di seluruh Indonesia.</p>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Dengan komitmen untuk selalu menyediakan produk terbaik, kami bekerja sama langsung dengan petani kemiri lokal untuk memastikan kualitas, kesegaran, dan keberlanjutan produk.</p>
+                        
+                        <div class="grid grid-cols-2 gap-4 mb-8">
+                            <div class="flex items-center gap-3">
+                                <div class="bg-emerald-100 p-3 rounded-full">
+                                    <i class="fas fa-check text-emerald-600"></i>
+                                </div>
+                                <span class="text-gray-700 font-medium">Produk Berkualitas</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="bg-emerald-100 p-3 rounded-full">
+                                    <i class="fas fa-check text-emerald-600"></i>
+                                </div>
+                                <span class="text-gray-700 font-medium">Harga Kompetitif</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="bg-emerald-100 p-3 rounded-full">
+                                    <i class="fas fa-check text-emerald-600"></i>
+                                </div>
+                                <span class="text-gray-700 font-medium">Pengiriman Cepat</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="bg-emerald-100 p-3 rounded-full">
+                                    <i class="fas fa-check text-emerald-600"></i>
+                                </div>
+                                <span class="text-gray-700 font-medium">Terpercaya</span>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/6281281929544" class="inline-flex items-center bg-emerald-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-emerald-700 transition">
+                            <i class="fab fa-whatsapp mr-2 text-xl"></i>Hubungi Kami Sekarang
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery / Proses -->
+        <section class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center mb-14">
+                    <span class="bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-semibold">GALERI</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-4">Proses & Kualitas Kami</h2>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="relative group overflow-hidden rounded-2xl">
+                        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=400&h=400&fit=crop" alt="Kemiri Segar" class="w-full h-48 object-cover group-hover:scale-110 transition duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                            <p class="text-white font-semibold">Kemiri Segar</p>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-2xl">
+                        <img src="https://images.unsplash.com/photo-1599420186946-7b6fb4e297f0?w=400&h=400&fit=crop" alt="Proses Seleksi" class="w-full h-48 object-cover group-hover:scale-110 transition duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                            <p class="text-white font-semibold">Proses Seleksi</p>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-2xl">
+                        <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&h=400&fit=crop" alt="Pengemasan" class="w-full h-48 object-cover group-hover:scale-110 transition duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                            <p class="text-white font-semibold">Pengemasan</p>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-2xl">
+                        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=400&h=400&fit=crop" alt="Gudang Kami" class="w-full h-48 object-cover group-hover:scale-110 transition duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                            <p class="text-white font-semibold">Gudang Kami</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimoni -->
+        <section class="py-20 bg-emerald-700">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center mb-14">
+                    <span class="bg-white/20 text-white px-4 py-2 rounded-full text-sm font-semibold">TESTIMONI</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mt-4">Apa Kata Pelanggan Kami?</h2>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-2xl">
+                        <div class="flex items-center gap-1 mb-4">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                        <p class="text-gray-600 mb-6">"Kualitas kemiri sangat bagus, biji utuh dan tidak ada yang busuk. Pengiriman juga cepat. Sangat recommended!"</p>
+                        <div class="flex items-center gap-4">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="Customer" class="w-12 h-12 rounded-full object-cover">
+                            <div>
+                                <p class="font-semibold text-gray-800">Budi Santoso</p>
+                                <p class="text-sm text-gray-500">Pemilik Restoran, Jakarta</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl">
+                        <div class="flex items-center gap-1 mb-4">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                        <p class="text-gray-600 mb-6">"Sudah langganan 2 tahun. Harga bersaing dan kualitas selalu konsisten. Pelayanan juga ramah dan responsif."</p>
+                        <div class="flex items-center gap-4">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Customer" class="w-12 h-12 rounded-full object-cover">
+                            <div>
+                                <p class="font-semibold text-gray-800">Siti Rahayu</p>
+                                <p class="text-sm text-gray-500">Distributor, Surabaya</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl">
+                        <div class="flex items-center gap-1 mb-4">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                        <p class="text-gray-600 mb-6">"Untuk kebutuhan industri kosmetik kami, kemiri dari CV Alnes sangat cocok. Kualitas premium dengan harga terjangkau."</p>
+                        <div class="flex items-center gap-4">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop" alt="Customer" class="w-12 h-12 rounded-full object-cover">
+                            <div>
+                                <p class="font-semibold text-gray-800">Ahmad Fauzi</p>
+                                <p class="text-sm text-gray-500">CEO Kosmetik, Bandung</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak -->
+        <section id="kontak" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center mb-14">
+                    <span class="bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-semibold">HUBUNGI KAMI</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-4">Siap Melayani Anda</h2>
+                    <p class="text-gray-600 mt-3">Hubungi kami untuk pemesanan atau konsultasi produk</p>
+                </div>
+                <div class="grid md:grid-cols-4 gap-6">
+                    <a href="https://wa.me/6281281929544" class="bg-gradient-to-br from-green-500 to-green-600 p-8 rounded-2xl text-center text-white hover:shadow-xl transition group">
+                        <div class="bg-white/20 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition">
+                            <i class="fab fa-whatsapp text-3xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2">WhatsApp</h3>
+                        <p class="text-green-100">0812-8192-9544</p>
+                    </a>
+                    <a href="tel:+6281281929544" class="bg-gradient-to-br from-blue-500 to-blue-600 p-8 rounded-2xl text-center text-white hover:shadow-xl transition group">
+                        <div class="bg-white/20 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition">
+                            <i class="fas fa-phone text-3xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2">Telepon</h3>
+                        <p class="text-blue-100">0812-8192-9544</p>
+                    </a>
+                    <a href="mailto:info@alnessuksesmakmur.com" class="bg-gradient-to-br from-red-500 to-red-600 p-8 rounded-2xl text-center text-white hover:shadow-xl transition group">
+                        <div class="bg-white/20 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition">
+                            <i class="fas fa-envelope text-3xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2">Email</h3>
+                        <p class="text-red-100 text-sm">info@alnessuksesmakmur.com</p>
+                    </a>
+                    <div class="bg-gradient-to-br from-purple-500 to-purple-600 p-8 rounded-2xl text-center text-white group">
+                        <div class="bg-white/20 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition">
+                            <i class="fas fa-map-marker-alt text-3xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2">Alamat</h3>
+                        <p class="text-purple-100 text-sm">Jl. Kemiri Raya No. 123, Indonesia</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="py-16 gradient-bg">
+            <div class="max-w-4xl mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Siap Memesan Kemiri Berkualitas?</h2>
+                <p class="text-emerald-100 mb-8 text-lg">Hubungi kami sekarang dan dapatkan penawaran terbaik untuk kebutuhan Anda!</p>
+                <a href="https://wa.me/6281281929544" class="inline-flex items-center bg-white text-emerald-700 px-10 py-4 rounded-xl font-bold text-lg hover:bg-emerald-50 transition shadow-lg">
+                    <i class="fab fa-whatsapp mr-3 text-2xl"></i>Pesan Sekarang via WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-white py-16">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="grid md:grid-cols-4 gap-10 mb-10">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-emerald-500">
+                                <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=100&h=100&fit=crop" alt="Logo" class="w-full h-full object-cover">
+                            </div>
+                            <span class="text-xl font-bold">CV Alnes Sukses Makmur</span>
+                        </div>
+                        <p class="text-gray-400 mb-4">Supplier kemiri berkualitas tinggi untuk kebutuhan rumah tangga dan industri di seluruh Indonesia.</p>
+                        <div class="flex gap-4">
+                            <a href="#" class="bg-gray-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-emerald-600 transition">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="bg-gray-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-emerald-600 transition">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="bg-gray-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-emerald-600 transition">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-4">Link Cepat</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#beranda" class="text-gray-400 hover:text-emerald-500 transition">Beranda</a></li>
+                            <li><a href="#produk" class="text-gray-400 hover:text-emerald-500 transition">Produk</a></li>
+                            <li><a href="#tentang" class="text-gray-400 hover:text-emerald-500 transition">Tentang Kami</a></li>
+                            <li><a href="#kontak" class="text-gray-400 hover:text-emerald-500 transition">Kontak</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-4">Produk Kami</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#produk" class="text-gray-400 hover:text-emerald-500 transition">Kemiri Utuh Grade A</a></li>
+                            <li><a href="#produk" class="text-gray-400 hover:text-emerald-500 transition">Kemiri Pecah</a></li>
+                            <li><a href="#produk" class="text-gray-400 hover:text-emerald-500 transition">Paket Grosir</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-4">Kontak</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-center gap-3 text-gray-400">
+                                <i class="fab fa-whatsapp text-emerald-500"></i>0812-8192-9544
+                            </li>
+                            <li class="flex items-center gap-3 text-gray-400">
+                                <i class="fas fa-envelope text-emerald-500"></i>info@alnessuksesmakmur.com
+                            </li>
+                            <li class="flex items-start gap-3 text-gray-400">
+                                <i class="fas fa-map-marker-alt text-emerald-500 mt-1"></i>Jl. Kemiri Raya No. 123, Indonesia
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="border-t border-gray-800 pt-8 text-center">
+                    <p class="text-gray-500">&copy; 2026 CV Alnes Sukses Makmur. Hak Cipta Dilindungi.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- LOGIN PAGE -->
+    <div id="loginPage" class="hidden min-h-screen">
+        <div class="min-h-screen flex">
+            <!-- Left Side - Image -->
+            <div class="hidden lg:flex lg:w-1/2 relative">
+                <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=1200&h=1600&fit=crop" alt="Kemiri" class="w-full h-full object-cover">
+                <div class="absolute inset-0 login-bg flex items-center justify-center">
+                    <div class="text-center text-white p-10">
+                        <div class="w-24 h-24 rounded-full overflow-hidden border-4 border-white/30 mx-auto mb-6">
+                            <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=200&h=200&fit=crop" alt="Logo" class="w-full h-full object-cover">
+                        </div>
+                        <h2 class="text-4xl font-bold mb-4">CV Alnes Sukses Makmur</h2>
+                        <p class="text-emerald-200 text-lg mb-8">Dashboard Manajemen Penjualan Kemiri</p>
+                        <div class="grid grid-cols-3 gap-4">
+                            <div class="bg-white/10 p-4 rounded-xl">
+                                <p class="text-3xl font-bold">500+</p>
+                                <p class="text-sm text-emerald-200">Pelanggan</p>
+                            </div>
+                            <div class="bg-white/10 p-4 rounded-xl">
+                                <p class="text-3xl font-bold">50+</p>
+                                <p class="text-sm text-emerald-200">Ton/Bulan</p>
+                            </div>
+                            <div class="bg-white/10 p-4 rounded-xl">
+                                <p class="text-3xl font-bold">34</p>
+                                <p class="text-sm text-emerald-200">Provinsi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Right Side - Login Form -->
+            <div class="w-full lg:w-1/2 flex items-center justify-center p-8 bg-gray-50">
+                <div class="w-full max-w-md">
+                    <button onclick="showPage('home')" class="flex items-center text-gray-600 hover:text-emerald-600 mb-8 transition">
+                        <i class="fas fa-arrow-left mr-2"></i>Kembali ke Beranda
+                    </button>
+                    
+                    <div class="bg-white rounded-2xl shadow-xl p-8">
+                        <div class="text-center mb-8">
+                            <div class="lg:hidden w-20 h-20 rounded-full overflow-hidden border-4 border-emerald-100 mx-auto mb-4">
+                                <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=200&h=200&fit=crop" alt="Logo" class="w-full h-full object-cover">
+                            </div>
+                            <h1 class="text-2xl font-bold text-gray-800">Login Dashboard</h1>
+                            <p class="text-gray-500 mt-2">Masuk untuk mengakses panel admin</p>
+                        </div>
+
+                        <form id="loginForm" onsubmit="handleLogin(event)">
+                            <div class="mb-5">
+                                <label class="block text-gray-700 text-sm font-semibold mb-2">
+                                    <i class="fas fa-user mr-2 text-emerald-600"></i>Username
+                                </label>
+                                <input type="text" id="loginUsername" required 
+                                    class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition"
+                                    placeholder="Masukkan username">
+                            </div>
+                            <div class="mb-5">
+                                <label class="block text-gray-700 text-sm font-semibold mb-2">
+                                    <i class="fas fa-lock mr-2 text-emerald-600"></i>Password
+                                </label>
+                                <div class="relative">
+                                    <input type="password" id="loginPassword" required 
+                                        class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition"
+                                        placeholder="Masukkan password">
+                                    <button type="button" onclick="togglePassword()" class="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600">
+                                        <i class="fas fa-eye" id="eyeIcon"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between mb-6">
+                                <label class="flex items-center">
+                                    <input type="checkbox" id="rememberMe" class="w-4 h-4 text-emerald-600 border-gray-300 rounded focus:ring-emerald-500">
+                                    <span class="ml-2 text-sm text-gray-600">Ingat saya</span>
+                                </label>
+                            </div>
+                            <button type="submit" class="w-full bg-emerald-600 text-white py-4 rounded-xl font-bold hover:bg-emerald-700 transition flex items-center justify-center">
+                                <i class="fas fa-sign-in-alt mr-2"></i>Masuk ke Dashboard
+                            </button>
+                        </form>
+
+                        <div id="loginError" class="hidden mt-4 bg-red-100 text-red-700 p-4 rounded-xl text-center">
+                            <i class="fas fa-exclamation-circle mr-2"></i>Username atau password salah!
+                        </div>
+
+                        <div class="mt-8 p-4 bg-emerald-50 rounded-xl">
+                            <p class="text-sm text-emerald-800 font-semibold mb-2"><i class="fas fa-info-circle mr-2"></i>Demo Login:</p>
+                            <p class="text-sm text-emerald-700">Username: <strong>admin</strong></p>
+                            <p class="text-sm text-emerald-700">Password: <strong>admin123</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DASHBOARD PAGE -->
+    <div id="dashboardPage" class="hidden">
+        <!-- Dashboard Header -->
+        <div class="bg-gradient-to-r from-emerald-700 to-emerald-600 text-white">
+            <div class="max-w-7xl mx-auto px-4 py-6">
+                <div class="flex justify-between items-center">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-white/30">
+                            <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=100&h=100&fit=crop" alt="Logo" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h1 class="text-2xl font-bold">Dashboard Penjualan</h1>
+                            <p class="text-emerald-200 text-sm">CV Alnes Sukses Makmur</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="hidden md:flex items-center gap-3 bg-white/10 px-4 py-2 rounded-xl">
+                            <div class="w-10 h-10 rounded-full overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop" alt="Admin" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <p class="font-semibold text-sm" id="welcomeUser">Admin</p>
+                                <p class="text-xs text-emerald-200">Administrator</p>
+                            </div>
+                        </div>
+                        <button onclick="showPage('home')" class="bg-white/10 hover:bg-white/20 px-4 py-2 rounded-xl transition">
+                            <i class="fas fa-home mr-2"></i>Beranda
+                        </button>
+                        <button onclick="handleLogout()" class="bg-red-500 hover:bg-red-600 px-4 py-2 rounded-xl transition">
+                            <i class="fas fa-sign-out-alt mr-2"></i>Keluar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-8">
+            <!-- Summary Cards -->
+            <div class="grid md:grid-cols-4 gap-6 mb-8">
+                <div class="bg-white p-6 rounded-2xl card-shadow border-l-4 border-blue-500 hover:shadow-xl transition">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-gray-500 text-sm font-medium">Penjualan Hari Ini</p>
+                            <p class="text-2xl font-bold text-gray-800 mt-1" id="todaySales">Rp 0</p>
+                            <p class="text-xs text-blue-500 mt-2"><i class="fas fa-calendar-day mr-1"></i>Hari ini</p>
+                        </div>
+                        <div class="bg-blue-100 p-4 rounded-2xl">
+                            <i class="fas fa-calendar-day text-blue-500 text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl card-shadow border-l-4 border-green-500 hover:shadow-xl transition">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-gray-500 text-sm font-medium">Penjualan Minggu Ini</p>
+                            <p class="text-2xl font-bold text-gray-800 mt-1" id="weeklySales">Rp 0</p>
+                            <p class="text-xs text-green-500 mt-2"><i class="fas fa-calendar-week mr-1"></i>7 hari terakhir</p>
+                        </div>
+                        <div class="bg-green-100 p-4 rounded-2xl">
+                            <i class="fas fa-calendar-week text-green-500 text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl card-shadow border-l-4 border-yellow-500 hover:shadow-xl transition">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-gray-500 text-sm font-medium">Penjualan Bulan Ini</p>
+                            <p class="text-2xl font-bold text-gray-800 mt-1" id="monthlySales">Rp 0</p>
+                            <p class="text-xs text-yellow-500 mt-2"><i class="fas fa-calendar-alt mr-1"></i>Bulan ini</p>
+                        </div>
+                        <div class="bg-yellow-100 p-4 rounded-2xl">
+                            <i class="fas fa-calendar-alt text-yellow-500 text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl card-shadow border-l-4 border-purple-500 hover:shadow-xl transition">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-gray-500 text-sm font-medium">Penjualan Tahun Ini</p>
+                            <p class="text-2xl font-bold text-gray-800 mt-1" id="yearlySales">Rp 0</p>
+                            <p class="text-xs text-purple-500 mt-2"><i class="fas fa-calendar mr-1"></i>Tahun 2026</p>
+                        </div>
+                        <div class="bg-purple-100 p-4 rounded-2xl">
+                            <i class="fas fa-calendar text-purple-500 text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-gradient-to-r from-emerald-500 to-emerald-600 p-6 rounded-2xl text-white">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-emerald-100 text-sm">Total Transaksi</p>
+                            <p class="text-3xl font-bold mt-1" id="totalTransactions">0</p>
+                        </div>
+                        <i class="fas fa-receipt text-4xl text-white/30"></i>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-r from-blue-500 to-blue-600 p-6 rounded-2xl text-white">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-blue-100 text-sm">Total Kg Terjual</p>
+                            <p class="text-3xl font-bold mt-1" id="totalKg">0 kg</p>
+                        </div>
+                        <i class="fas fa-weight text-4xl text-white/30"></i>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-r from-orange-500 to-orange-600 p-6 rounded-2xl text-white">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-orange-100 text-sm">Rata-rata per Transaksi</p>
+                            <p class="text-3xl font-bold mt-1" id="avgTransaction">Rp 0</p>
+                        </div>
+                        <i class="fas fa-chart-line text-4xl text-white/30"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Form & Charts -->
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <!-- Form Input Penjualan -->
+                <div class="bg-white p-6 rounded-2xl card-shadow">
+                    <h2 class="text-xl font-bold text-gray-800 mb-6 flex items-center">
+                        <div class="bg-emerald-100 p-2 rounded-lg mr-3">
+                            <i class="fas fa-plus text-emerald-600"></i>
+                        </div>
+                        Tambah Penjualan
+                    </h2>
+                    <form id="salesForm" onsubmit="addSale(event)">
+                        <div class="mb-4">
+                            <label class="block text-gray-700 text-sm font-semibold mb-2">Tanggal</label>
+                            <input type="date" id="saleDate" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 text-sm font-semibold mb-2">Produk</label>
+                            <select id="saleProduct" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 transition">
+                                <option value="">Pilih Produk</option>
+                                <option value="Kemiri Utuh Grade A">Kemiri Utuh Grade A</option>
+                                <option value="Kemiri Pecah">Kemiri Pecah</option>
+                                <option value="Kemiri Grosir">Kemiri Grosir (50kg)</option>
+                            </select>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 text-sm font-semibold mb-2">Jumlah (kg)</label>
+                            <input type="number" id="saleQty" min="1" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 transition" placeholder="Masukkan jumlah">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 text-sm font-semibold mb-2">Harga per Kg (Rp)</label>
+                            <input type="number" id="salePrice" min="1000" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 transition" placeholder="Masukkan harga">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-gray-700 text-sm font-semibold mb-2">Nama Pembeli</label>
+                            <input type="text" id="saleBuyer" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 transition" placeholder="Nama pembeli">
+                        </div>
+                        <button type="submit" class="w-full bg-emerald-600 text-white py-4 rounded-xl font-bold hover:bg-emerald-700 transition flex items-center justify-center">
+                            <i class="fas fa-save mr-2"></i>Simpan Penjualan
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Chart -->
+                <div class="md:col-span-2 bg-white p-6 rounded-2xl card-shadow">
+                    <div class="flex justify-between items-center mb-6">
+                        <h2 class="text-xl font-bold text-gray-800 flex items-center">
+                            <div class="bg-blue-100 p-2 rounded-lg mr-3">
+                                <i class="fas fa-chart-bar text-blue-600"></i>
+                            </div>
+                            Grafik Penjualan
+                        </h2>
+                        <select id="chartPeriod" onchange="updateChart()" class="px-4 py-2 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 transition">
+                            <option value="daily">Harian (7 Hari)</option>
+                            <option value="weekly">Mingguan (4 Minggu)</option>
+                            <option value="monthly">Bulanan (12 Bulan)</option>
+                            <option value="yearly">Tahunan (5 Tahun)</option>
+                        </select>
+                    </div>
+                    <canvas id="salesChart" height="250"></canvas>
+                </div>
+            </div>
+
+            <!-- Tabel Riwayat Penjualan -->
+            <div class="bg-white rounded-2xl card-shadow overflow-hidden">
+                <div class="p-6 border-b">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                        <h2 class="text-xl font-bold text-gray-800 flex items-center">
+                            <div class="bg-purple-100 p-2 rounded-lg mr-3">
+                                <i class="fas fa-history text-purple-600"></i>
+                            </div>
+                            Riwayat Penjualan
+                        </h2>
+                        <div class="flex flex-wrap gap-3">
+                            <div class="relative">
+                                <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                                <input type="text" id="searchInput" onkeyup="filterTable()" placeholder="Cari transaksi..." class="pl-10 pr-4 py-2 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 transition">
+                            </div>
+                            <button onclick="exportData()" class="bg-blue-600 text-white px-5 py-2 rounded-xl hover:bg-blue-700 transition flex items-center">
+                                <i class="fas fa-download mr-2"></i>Export CSV
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-6 py-4 text-left text-xs font-bold text-gray-500 uppercase">Tanggal</th>
+                                <th class="px-6 py-4 text-left text-xs font-bold text-gray-500 uppercase">Produk</th>
+                                <th class="px-6 py-4 text-left text-xs font-bold text-gray-500 uppercase">Pembeli</th>
+                                <th class="px-6 py-4 text-left text-xs font-bold text-gray-500 uppercase">Qty</th>
+                                <th class="px-6 py-4 text-left text-xs font-bold text-gray-500 uppercase">Harga/kg</th>
+                                <th class="px-6 py-4 text-left text-xs font-bold text-gray-500 uppercase">Total</th>
+                                <th class="px-6 py-4 text-left text-xs font-bold text-gray-500 uppercase">Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="salesTable" class="divide-y divide-gray-200">
+                        </tbody>
+                    </table>
+                </div>
+                <div class="p-8 bg-gray-50 text-center text-gray-500" id="noData">
+                    <i class="fas fa-inbox text-5xl mb-3 text-gray-300"></i>
+                    <p class="font-semibold">Belum ada data penjualan</p>
+                    <p class="text-sm">Tambahkan penjualan pertama Anda</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Modal -->
+    <div id="editModal" class="hidden fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4">
+        <div class="bg-white rounded-2xl p-6 w-full max-w-md">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-xl font-bold text-gray-800">Edit Penjualan</h3>
+                <button onclick="closeModal()" class="text-gray-400 hover:text-gray-600">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+            <form id="editForm" onsubmit="updateSale(event)">
+                <input type="hidden" id="editId">
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-semibold mb-2">Tanggal</label>
+                    <input type="date" id="editDate" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl">
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-semibold mb-2">Produk</label>
+                    <select id="editProduct" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl">
+                        <option value="Kemiri Utuh Grade A">Kemiri Utuh Grade A</option>
+                        <option value="Kemiri Pecah">Kemiri Pecah</option>
+                        <option value="Kemiri Grosir">Kemiri Grosir (50kg)</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-semibold mb-2">Jumlah (kg)</label>
+                    <input type="number" id="editQty" min="1" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl">
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-semibold mb-2">Harga per Kg (Rp)</label>
+                    <input type="number" id="editPrice" min="1000" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl">
+                </div>
+                <div class="mb-6">
+                    <label class="block text-gray-700 text-sm font-semibold mb-2">Nama Pembeli</label>
+                    <input type="text" id="editBuyer" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl">
+                </div>
+                <div class="flex gap-3">
+                    <button type="button" onclick="closeModal()" class="flex-1 bg-gray-200 text-gray-700 py-3 rounded-xl font-semibold hover:bg-gray-300 transition">Batal</button>
+                    <button type="submit" class="flex-1 bg-emerald-600 text-white py-3 rounded-xl font-semibold hover:bg-emerald-700 transition">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="hidden fixed bottom-4 right-4 bg-emerald-600 text-white px-6 py-4 rounded-xl shadow-2xl z-50 flex items-center">
+        <i class="fas fa-check-circle mr-3 text-xl"></i><span id="toastMessage">Berhasil!</span>
+    </div>
+
+    <script>
+        // =====================
+        // AUTHENTICATION SYSTEM
+        // =====================
+        const VALID_USERS = [
+            { username: 'admin', password: 'admin123', name: 'Administrator' },
+            { username: 'alnes', password: 'sukses123', name: 'CV Alnes' }
+        ];
+
+        let isLoggedIn = JSON.parse(localStorage.getItem('isLoggedIn')) || false;
+        let currentUser = JSON.parse(localStorage.getItem('currentUser')) || null;
+
+        function checkLoginAndShowDashboard() {
+            if (isLoggedIn && currentUser) {
+                showPage('dashboard');
+            } else {
+                showPage('login');
+            }
+        }
+
+        function handleLogin(e) {
+            e.preventDefault();
+            const username = document.getElementById('loginUsername').value;
+            const password = document.getElementById('loginPassword').value;
+            const remember = document.getElementById('rememberMe').checked;
+
+            const user = VALID_USERS.find(u => u.username === username && u.password === password);
+            
+            if (user) {
+                isLoggedIn = true;
+                currentUser = { username: user.username, name: user.name };
+                
+                if (remember) {
+                    localStorage.setItem('isLoggedIn', 'true');
+                    localStorage.setItem('currentUser', JSON.stringify(currentUser));
+                } else {
+                    sessionStorage.setItem('isLoggedIn', 'true');
+                    sessionStorage.setItem('currentUser', JSON.stringify(currentUser));
+                }
+
+                document.getElementById('loginError').classList.add('hidden');
+                showPage('dashboard');
+                showToast('Login berhasil! Selamat datang, ' + user.name);
+            } else {
+                document.getElementById('loginError').classList.remove('hidden');
+            }
+        }
+
+        function handleLogout() {
+            if (confirm('Apakah Anda yakin ingin keluar?')) {
+                isLoggedIn = false;
+                currentUser = null;
+                localStorage.removeItem('isLoggedIn');
+                localStorage.removeItem('currentUser');
+                sessionStorage.removeItem('isLoggedIn');
+                sessionStorage.removeItem('currentUser');
+                showPage('home');
+                showToast('Anda telah keluar dari sistem');
+            }
+        }
+
+        function togglePassword() {
+            const passwordInput = document.getElementById('loginPassword');
+            const eyeIcon = document.getElementById('eyeIcon');
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                eyeIcon.classList.remove('fa-eye');
+                eyeIcon.classList.add('fa-eye-slash');
+            } else {
+                passwordInput.type = 'password';
+                eyeIcon.classList.remove('fa-eye-slash');
+                eyeIcon.classList.add('fa-eye');
+            }
+        }
+
+        // Check session on load
+        function checkSession() {
+            const sessionLoggedIn = sessionStorage.getItem('isLoggedIn');
+            const localLoggedIn = localStorage.getItem('isLoggedIn');
+            
+            if (sessionLoggedIn || localLoggedIn) {
+                isLoggedIn = true;
+                currentUser = JSON.parse(sessionStorage.getItem('currentUser') || localStorage.getItem('currentUser'));
+            }
+        }
+
+        // =====================
+        // SALES DASHBOARD
+        // =====================
+        let sales = JSON.parse(localStorage.getItem('kemiriSales')) || [];
+        let salesChart;
+
+        document.getElementById('saleDate').valueAsDate = new Date();
+
+        function showPage(page) {
+            document.getElementById('homePage').classList.add('hidden');
+            document.getElementById('loginPage').classList.add('hidden');
+            document.getElementById('dashboardPage').classList.add('hidden');
+            
+            if (page === 'home') {
+                document.getElementById('homePage').classList.remove('hidden');
+            } else if (page === 'login') {
+                document.getElementById('loginPage').classList.remove('hidden');
+                document.getElementById('loginForm').reset();
+                document.getElementById('loginError').classList.add('hidden');
+            } else if (page === 'dashboard') {
+                if (!isLoggedIn) {
+                    showPage('login');
+                    return;
+                }
+                document.getElementById('dashboardPage').classList.remove('hidden');
+                if (currentUser) {
+                    document.getElementById('welcomeUser').textContent = currentUser.name;
+                }
+                updateDashboard();
+                initChart();
+            }
+            
+            document.getElementById('mobileMenu').classList.add('hidden');
+            window.scrollTo(0, 0);
+        }
+
+        function toggleMobile() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        function formatRupiah(num) {
+            return 'Rp ' + num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+        }
+
+        function formatDate(dateStr) {
+            const date = new Date(dateStr);
+            return date.toLocaleDateString('id-ID', { day: '2-digit', month: 'short', year: 'numeric' });
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMessage').textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3000);
+        }
+
+        function addSale(e) {
+            e.preventDefault();
+            const sale = {
+                id: Date.now(),
+                date: document.getElementById('saleDate').value,
+                product: document.getElementById('saleProduct').value,
+                qty: parseInt(document.getElementById('saleQty').value),
+                price: parseInt(document.getElementById('salePrice').value),
+                buyer: document.getElementById('saleBuyer').value,
+                total: parseInt(document.getElementById('saleQty').value) * parseInt(document.getElementById('salePrice').value)
+            };
+            sales.unshift(sale);
+            saveSales();
+            updateDashboard();
+            updateChart();
+            document.getElementById('salesForm').reset();
+            document.getElementById('saleDate').valueAsDate = new Date();
+            showToast('Penjualan berhasil ditambahkan!');
+        }
+
+        function saveSales() {
+            localStorage.setItem('kemiriSales', JSON.stringify(sales));
+        }
+
+        function updateDashboard() {
+            const today = new Date().toISOString().split('T')[0];
+            const weekAgo = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString().split('T')[0];
+            const monthStart = new Date(new Date().getFullYear(), new Date().getMonth(), 1).toISOString().split('T')[0];
+            const yearStart = new Date(new Date().getFullYear(), 0, 1).toISOString().split('T')[0];
+
+            const todayTotal = sales.filter(s => s.date === today).reduce((sum, s) => sum + s.total, 0);
+            const weeklyTotal = sales.filter(s => s.date >= weekAgo).reduce((sum, s) => sum + s.total, 0);
+            const monthlyTotal = sales.filter(s => s.date >= monthStart).reduce((sum, s) => sum + s.total, 0);
+            const yearlyTotal = sales.filter(s => s.date >= yearStart).reduce((sum, s) => sum + s.total, 0);
+
+            document.getElementById('todaySales').textContent = formatRupiah(todayTotal);
+            document.getElementById('weeklySales').textContent = formatRupiah(weeklyTotal);
+            document.getElementById('monthlySales').textContent = formatRupiah(monthlyTotal);
+            document.getElementById('yearlySales').textContent = formatRupiah(yearlyTotal);
+
+            // Quick stats
+            const totalQty = sales.reduce((sum, s) => sum + s.qty, 0);
+            const totalSales = sales.reduce((sum, s) => sum + s.total, 0);
+            const avgSale = sales.length > 0 ? Math.round(totalSales / sales.length) : 0;
+
+            document.getElementById('totalTransactions').textContent = sales.length;
+            document.getElementById('totalKg').textContent = totalQty + ' kg';
+            document.getElementById('avgTransaction').textContent = formatRupiah(avgSale);
+
+            renderTable();
+        }
+
+        function renderTable() {
+            const tbody = document.getElementById('salesTable');
+            const noData = document.getElementById('noData');
+            
+            if (sales.length === 0) {
+                tbody.innerHTML = '';
+                noData.classList.remove('hidden');
+                return;
+            }
+            
+            noData.classList.add('hidden');
+            tbody.innerHTML = sales.map(sale => `
+                <tr class="hover:bg-gray-50 transition">
+                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-800">${formatDate(sale.date)}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm">
+                        <span class="bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-xs font-semibold">${sale.product}</span>
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">${sale.buyer}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm font-semibold">${sale.qty} kg</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600">${formatRupiah(sale.price)}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm font-bold text-emerald-600">${formatRupiah(sale.total)}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm">
+                        <button onclick="editSale(${sale.id})" class="bg-blue-100 text-blue-600 hover:bg-blue-200 p-2 rounded-lg mr-2 transition">
+                            <i class="fas fa-edit"></i>
+                        </button>
+                        <button onclick="deleteSale(${sale.id})" class="bg-red-100 text-red-600 hover:bg-red-200 p-2 rounded-lg transition">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function filterTable() {
+            const filter = document.getElementById('searchInput').value.toLowerCase();
+            const rows = document.querySelectorAll('#salesTable tr');
+            rows.forEach(row => {
+                const text = row.textContent.toLowerCase();
+                row.style.display = text.includes(filter) ? '' : 'none';
+            });
+        }
+
+        function editSale(id) {
+            const sale = sales.find(s => s.id === id);
+            if (sale) {
+                document.getElementById('editId').value = sale.id;
+                document.getElementById('editDate').value = sale.date;
+                document.getElementById('editProduct').value = sale.product;
+                document.getElementById('editQty').value = sale.qty;
+                document.getElementById('editPrice').value = sale.price;
+                document.getElementById('editBuyer').value = sale.buyer;
+                document.getElementById('editModal').classList.remove('hidden');
+            }
+        }
+
+        function updateSale(e) {
+            e.preventDefault();
+            const id = parseInt(document.getElementById('editId').value);
+            const index = sales.findIndex(s => s.id === id);
+            if (index !== -1) {
+                sales[index] = {
+                    id: id,
+                    date: document.getElementById('editDate').value,
+                    product: document.getElementById('editProduct').value,
+                    qty: parseInt(document.getElementById('editQty').value),
+                    price: parseInt(document.getElementById('editPrice').value),
+                    buyer: document.getElementById('editBuyer').value,
+                    total: parseInt(document.getElementById('editQty').value) * parseInt(document.getElementById('editPrice').value)
+                };
+                saveSales();
+                updateDashboard();
+                updateChart();
+                closeModal();
+                showToast('Penjualan berhasil diperbarui!');
+            }
+        }
+
+        function closeModal() {
+            document.getElementById('editModal').classList.add('hidden');
+        }
+
+        function deleteSale(id) {
+            if (confirm('Apakah Anda yakin ingin menghapus data ini?')) {
+                sales = sales.filter(s => s.id !== id);
+                saveSales();
+                updateDashboard();
+                updateChart();
+                showToast('Penjualan berhasil dihapus!');
+            }
+        }
+
+        function initChart() {
+            const ctx = document.getElementById('salesChart').getContext('2d');
+            if (salesChart) salesChart.destroy();
+            
+            salesChart = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        label: 'Penjualan (Rp)',
+                        data: [],
+                        backgroundColor: 'rgba(16, 185, 129, 0.7)',
+                        borderColor: 'rgba(16, 185, 129, 1)',
+                        borderWidth: 2,
+                        borderRadius: 8,
+                        borderSkipped: false
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: { display: false }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            ticks: {
+                                callback: value => 'Rp ' + value.toLocaleString('id-ID')
+                            },
+                            grid: { color: 'rgba(0,0,0,0.05)' }
+                        },
+                        x: {
+                            grid: { display: false }
+                        }
+                    }
+                }
+            });
+            updateChart();
+        }
+
+        function updateChart() {
+            const period = document.getElementById('chartPeriod').value;
+            let labels = [];
+            let data = [];
+
+            if (period === 'daily') {
+                for (let i = 6; i >= 0; i--) {
+                    const date = new Date(Date.now() - i * 24 * 60 * 60 * 1000);
+                    const dateStr = date.toISOString().split('T')[0];
+                    labels.push(date.toLocaleDateString('id-ID', { weekday: 'short', day: 'numeric' }));
+                    data.push(sales.filter(s => s.date === dateStr).reduce((sum, s) => sum + s.total, 0));
+                }
+            } else if (period === 'weekly') {
+                for (let i = 3; i >= 0; i--) {
+                    const weekEnd = new Date(Date.now() - i * 7 * 24 * 60 * 60 * 1000);
+                    const weekStart = new Date(weekEnd - 6 * 24 * 60 * 60 * 1000);
+                    labels.push(`Minggu ${4 - i}`);
+                    data.push(sales.filter(s => {
+                        const d = new Date(s.date);
+                        return d >= weekStart && d <= weekEnd;
+                    }).reduce((sum, s) => sum + s.total, 0));
+                }
+            } else if (period === 'monthly') {
+                const months = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Ags', 'Sep', 'Okt', 'Nov', 'Des'];
+                for (let i = 11; i >= 0; i--) {
+                    const date = new Date();
+                    date.setMonth(date.getMonth() - i);
+                    const year = date.getFullYear();
+                    const month = date.getMonth();
+                    labels.push(months[month] + ' ' + year.toString().slice(-2));
+                    data.push(sales.filter(s => {
+                        const d = new Date(s.date);
+                        return d.getFullYear() === year && d.getMonth() === month;
+                    }).reduce((sum, s) => sum + s.total, 0));
+                }
+            } else if (period === 'yearly') {
+                const currentYear = new Date().getFullYear();
+                for (let i = 4; i >= 0; i--) {
+                    const year = currentYear - i;
+                    labels.push(year.toString());
+                    data.push(sales.filter(s => new Date(s.date).getFullYear() === year).reduce((sum, s) => sum + s.total, 0));
+                }
+            }
+
+            if (salesChart) {
+                salesChart.data.labels = labels;
+                salesChart.data.datasets[0].data = data;
+                salesChart.update();
+            }
+        }
+
+        function exportData() {
+            if (sales.length === 0) {
+                showToast('Tidak ada data untuk diekspor!');
+                return;
+            }
+            
+            let csv = 'Tanggal,Produk,Pembeli,Qty (kg),Harga/kg,Total\n';
+            sales.forEach(s => {
+                csv += `${s.date},${s.product},${s.buyer},${s.qty},${s.price},${s.total}\n`;
+            });
+            
+            const blob = new Blob([csv], { type: 'text/csv' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `penjualan_kemiri_${new Date().toISOString().split('T')[0]}.csv`;
+            a.click();
+            showToast('Data berhasil diekspor ke CSV!');
+        }
+
+        // Initialize
+        checkSession();
+    </script>
+</body>
+</html>
